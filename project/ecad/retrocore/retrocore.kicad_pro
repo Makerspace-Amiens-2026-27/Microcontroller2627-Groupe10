@@ -8,7 +8,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": ""
+      "sch_revision": "V0"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -418,7 +418,7 @@
     "meta": {
       "version": 1
     },
-    "page_layout_descr_file": "",
+    "page_layout_descr_file": "03/12/2026",
     "plot_directory": "",
     "reuse_designators": true,
     "subpart_first_id": 65,
@@ -430,7 +430,7 @@
         "uuid": "1cd45e07-612d-4f53-ab5a-60246ea81f9a"
       }
     ],
-    "used_designators": "J1,SW1-3,U1",
+    "used_designators": "#PWR1-17,C1-4,D1,J1-2,R1,SW1-3,U1",
     "variants": []
   },
   "sheets": [

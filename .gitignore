@@ -488,3 +488,4 @@ pyrightconfig.json
 
 # Configuration générée par les workflows GitHub Actions
 docs/_config_pages.yml
+project/ecad/retrocore/.history
